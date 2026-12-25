@@ -8,3 +8,4 @@ torchsde>=0.2.6
 arch>=7.0.0
 plotly>=5.20.0
 yfinance>=0.2.40
+networkx>=3.2.1
